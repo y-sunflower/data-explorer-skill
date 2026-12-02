@@ -9,7 +9,7 @@ It's based on the brand new [Polars CLI](https://github.com/pola-rs/polars/tree/
 ## Install
 
 ```bash
-npx skills add y-sunflower/data-explorer
+npx skills add y-sunflower/data-explorer-skill
 ```
 
 <br>
