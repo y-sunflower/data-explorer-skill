@@ -1,6 +1,8 @@
 # AI skill for exploring/analyzing data
 
-Data Explorer is a skill for AI agents to inspect schemas, summarize data, filter and join files, and export results with SQL. It uses the standalone Polars CLI to work with CSV, Parquet, NDJSON, and Arrow IPC files from any project, with no Python runtime or Polars library dependency.
+Data explorer is a skill for AI agents to inspect schemas, summarize data, filter and join files, and export results with SQL. It works with CSV, Parquet, NDJSON, and Arrow IPC files from any project.
+
+It's based on the brand new [Polars CLI](https://github.com/pola-rs/polars/tree/main/crates/polars-cli), that lets AI agents explore data in a very fast and concise way.
 
 <br>
 
